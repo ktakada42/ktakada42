@@ -1,8 +1,8 @@
 
       <svg
         width="495"
-        height="170"
-        viewBox="0 0 495 170"
+        height="150"
+        viewBox="0 0 495 150"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
@@ -139,7 +139,7 @@
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="53.16%">
+      <svg data-testid="lang-progress" width="90.06%">
         <rect
             height="8"
             
@@ -158,63 +158,17 @@
         class="stat"
         x="350"
         y="12.5"
-      >11 mins</text>
+      >2 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="24.6%">
+      <svg data-testid="lang-progress" width="9.39%">
         <rect
             height="8"
             
             rx="5" ry="5" x="0" y="0"
             class="lang-progress"
             style="animation-delay: 900ms;"
-        />
-      </svg>
-    </svg>
-  
-    </g>
-  </g><g transform="translate(0, 50)">
-    <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="Python">Python:</text>
-      <text
-        class="stat"
-        x="350"
-        y="12.5"
-      >8 mins</text>
-      
-    <svg width="220" x="110" y="4">
-      <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="17.56%">
-        <rect
-            height="8"
-            
-            rx="5" ry="5" x="0" y="0"
-            class="lang-progress"
-            style="animation-delay: 1050ms;"
-        />
-      </svg>
-    </svg>
-  
-    </g>
-  </g><g transform="translate(0, 75)">
-    <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="Other">Other:</text>
-      <text
-        class="stat"
-        x="350"
-        y="12.5"
-      >2 mins</text>
-      
-    <svg width="220" x="110" y="4">
-      <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="4.68%">
-        <rect
-            height="8"
-            
-            rx="5" ry="5" x="0" y="0"
-            class="lang-progress"
-            style="animation-delay: 1200ms;"
         />
       </svg>
     </svg>
